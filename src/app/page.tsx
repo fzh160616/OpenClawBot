@@ -102,7 +102,7 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-stone-50 px-4 py-12 text-stone-900">
+    <div className="min-h-screen bg-[rgba(228,244,232,0.85)] px-4 py-12 text-stone-900">
       <div className="mx-auto max-w-3xl space-y-6">
         <header className="space-y-3">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-stone-500">
